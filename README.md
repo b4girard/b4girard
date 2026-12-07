@@ -41,11 +41,11 @@ Estudante finalizando o curso técnico de **Informática no CEFET-RJ**, com form
 
 | Projeto | Descrição | Linguagem |
 |:--|:--|:--|
-| [**Arquivo_Cultural_PHP**](https://github.com/b4girard/Arquivo_Cultural_PHP) | Trabalho do 3º trimestre da disciplina de Web: uma espécie de biblioteca para livros e filmes. | ![PHP](https://img.shields.io/badge/PHP-7C3AED?style=flat&logo=php&logoColor=white) |
-| [**Arquivo-Cultural-LP**](https://github.com/b4girard/Arquivo-Cultural-LP) | Trabalho da disciplina de Linguagem de Programação: uma espécie de biblioteca para livros e filmes. | ![C#](https://img.shields.io/badge/C%23-10B981?style=flat&logo=csharp&logoColor=white) |
-| [**Problema_de_Transporte_CantoNoroeste**](https://github.com/b4girard/Problema_de_Transporte_CantoNoroeste) | Aplicação que resolve o Problema do Transporte pelo Método do Canto Noroeste, com execução passo a passo do algoritmo e interface gráfica. | ![Java](https://img.shields.io/badge/Java-7C3AED?style=flat&logo=openjdk&logoColor=white) |
-| [**Vital-Care**](https://github.com/b4girard/Vital-Care) | — | ![Kotlin](https://img.shields.io/badge/Kotlin-10B981?style=flat&logo=kotlin&logoColor=white) |
-| [**Sociologia-Digital**](https://github.com/b4girard/Sociologia-Digital) | — | ![JavaScript](https://img.shields.io/badge/JavaScript-7C3AED?style=flat&logo=javascript&logoColor=white) |
+| [**Arquivo_Cultural_PHP**](https://github.com/b4girard/Arquivo_Cultural_PHP) | Trabalho do 3º trimestre da disciplina de Web: uma espécie de biblioteca para livros e filmes. | `PHP` |
+| [**Arquivo-Cultural-LP**](https://github.com/b4girard/Arquivo-Cultural-LP) | Trabalho da disciplina de Linguagem de Programação: uma espécie de biblioteca para livros e filmes. | `C#` |
+| [**Problema_de_Transporte_CantoNoroeste**](https://github.com/b4girard/Problema_de_Transporte_CantoNoroeste) | Aplicação que resolve o Problema do Transporte pelo Método do Canto Noroeste, com execução passo a passo do algoritmo e interface gráfica. | `Java` |
+| [**Vital-Care**](https://github.com/b4girard/Vital-Care) | — | `Kotlin` |
+| [**Sociologia-Digital**](https://github.com/b4girard/Sociologia-Digital) | — | `JavaScript` |
 
 <div align="center">
 
