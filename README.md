@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=7C3AED&text=Isabelle%20Girard&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=Técnica%20em%20Informática%20·%20UFCI-RJ&descAlignY=58&descSize=18" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=7C3AED&text=Isabelle%20Girard&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=Técnica%20em%20Informática%20·%20CEFET-RJ&descAlignY=58&descSize=18" alt="header" />
 
-**Desenvolvedora em formação**
+**Desenvolvedora em formação · Apaixonada por backend e banco de dados · Transformando café em código ☕**
 
 <br/>
 
@@ -39,49 +39,15 @@ Estudante finalizando o curso técnico de **Informática no CEFET-RJ**, com form
 
 ## 🚀 Projetos
 
-<table align="center">
-  <tr>
-    <td valign="top" align="center">
-      <a href="https://github.com/b4girard/Arquivo_Cultural_PHP">
-        <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=b4girard&repo=Arquivo_Cultural_PHP&theme=dark&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=34D399&text_color=E5E7EB" alt="Arquivo_Cultural_PHP" />
-      </a>
-    </td>
-    <td valign="top" align="center">
-      <a href="https://github.com/b4girard/Arquivo-Cultural-LP">
-        <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=b4girard&repo=Arquivo-Cultural-LP&theme=dark&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=34D399&text_color=E5E7EB" alt="Arquivo-Cultural-LP" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" align="center">
-      <a href="https://github.com/b4girard/Problema_de_Transporte_CantoNoroeste">
-        <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=b4girard&repo=Problema_de_Transporte_CantoNoroeste&theme=dark&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=34D399&text_color=E5E7EB" alt="Problema_de_Transporte_CantoNoroeste" />
-      </a>
-    </td>
-    <td valign="top" align="center">
-      <a href="https://github.com/b4girard/Vital-Care">
-        <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=b4girard&repo=Vital-Care&theme=dark&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=34D399&text_color=E5E7EB" alt="Vital-Care" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" align="center">
-      <a href="https://github.com/b4girard/Sociologia-Digital">
-        <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=b4girard&repo=Sociologia-Digital&theme=dark&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=34D399&text_color=E5E7EB" alt="Sociologia-Digital" />
-      </a>
-    </td>
-    <td></td>
-  </tr>
-</table>
-
----
-
-## 📊 GitHub em números
+| Projeto | Descrição | Linguagem |
+|:--|:--|:--|
+| [**Arquivo_Cultural_PHP**](https://github.com/b4girard/Arquivo_Cultural_PHP) | Trabalho do 3º trimestre da disciplina de Web: uma espécie de biblioteca para livros e filmes. | ![PHP](https://img.shields.io/badge/PHP-7C3AED?style=flat&logo=php&logoColor=white) |
+| [**Arquivo-Cultural-LP**](https://github.com/b4girard/Arquivo-Cultural-LP) | Trabalho da disciplina de Linguagem de Programação: uma espécie de biblioteca para livros e filmes. | ![C#](https://img.shields.io/badge/C%23-10B981?style=flat&logo=csharp&logoColor=white) |
+| [**Problema_de_Transporte_CantoNoroeste**](https://github.com/b4girard/Problema_de_Transporte_CantoNoroeste) | Aplicação que resolve o Problema do Transporte pelo Método do Canto Noroeste, com execução passo a passo do algoritmo e interface gráfica. | ![Java](https://img.shields.io/badge/Java-7C3AED?style=flat&logo=openjdk&logoColor=white) |
+| [**Vital-Care**](https://github.com/b4girard/Vital-Care) | — | ![Kotlin](https://img.shields.io/badge/Kotlin-10B981?style=flat&logo=kotlin&logoColor=white) |
+| [**Sociologia-Digital**](https://github.com/b4girard/Sociologia-Digital) | — | ![JavaScript](https://img.shields.io/badge/JavaScript-7C3AED?style=flat&logo=javascript&logoColor=white) |
 
 <div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=b4girard&show_icons=true&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=34D399&text_color=E5E7EB&ring_color=A78BFA" alt="stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=b4girard&layout=compact&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=E5E7EB" alt="top langs" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=10B981&section=footer" alt="footer" />
 
