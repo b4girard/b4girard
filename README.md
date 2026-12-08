@@ -14,7 +14,7 @@
 
 ## 👋 Sobre mim
 
-Estudante finalizando o curso técnico de **Informática no CEFET-RJ**, com formatura este ano. Gosto de aprender na prática, resolver problemas reais e transformar ideias em projetos.
+Desenvolvedora em formação | Técnica em Informática pela UFCIRJ | Interesse em desenvolvimento de software, backend e banco de dados.
 
 - 🎓 **Formação:** Técnico em Informática, CEFET-RJ
 - 🗄️ **Foco:** backend e banco de dados
