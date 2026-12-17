@@ -46,7 +46,7 @@ Integração de sistemas
 </tr>
 </table>
 
-## / 01 — Stack
+##  01 — Stack
 
 <div align="center">
 
@@ -66,7 +66,7 @@ Integração de sistemas
 
 ---
 
-## / 02 — Projetos selecionados
+##  02 — Projetos selecionados
 
 <table>
 <tr>
@@ -151,7 +151,7 @@ Cada projeto representa uma oportunidade de aprender algo novo, experimentar tec
 
 ---
 
-## / 03 — Experiência
+##  03 — Experiência
 
 **CF Consultoria**  
 `Estagiária de TI`
