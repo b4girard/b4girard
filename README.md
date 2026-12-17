@@ -1,17 +1,14 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:302044,35:574078,70:718C79,100:A3B89A&text=ISABELLE%20GIRARD&fontColor=FFFFFF&fontSize=48&fontAlignY=40&desc=TECNOLOGIA%20%20%2F%2F%20CRIATIVIDADE%20%20%2F%2F%20DESENVOLVIMENTO&descSize=13&descAlignY=65" width="100%" alt="Isabelle Girard" />
 
-<br/>
+<p><sub>DESENVOLVEDORA DE SOFTWARE · TÉCNICA EM INFORMÁTICA PELA UFCIRJ</sub></p>
 
-<sub>DESENVOLVEDORA DE SOFTWARE · TÉCNICA EM INFORMÁTICA PELA UFCIRJ</sub>
-
-<br/><br/>
-
-[LinkedIn](https://www.linkedin.com/in/isabelle-girard-001451377/)
+<p>
+<a href="https://www.linkedin.com/in/isabelle-girard-001451377/">LinkedIn</a>
 &nbsp; · &nbsp;
-[GitHub](https://github.com/b4girard)
+<a href="https://github.com/b4girard">GitHub</a>
+</p>
 
 </div>
 
