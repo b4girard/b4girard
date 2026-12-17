@@ -1,54 +1,108 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=7C3AED&text=Isabelle%20Girard&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=Técnica%20em%20Informática%20·%20CEFET-RJ&descAlignY=58&descSize=18" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=302044,574078,718C79,A3B89A&text=Isabelle%20Girard&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=T%C3%A9cnica%20em%20Inform%C3%A1tica%20%7C%20UFCIRJ&descAlignY=58&descSize=18" width="100%" alt="Isabelle Girard" />
 
-**Desenvolvedora em formação · Apaixonada por backend e banco de dados · Transformando café em código ☕**
+**Desenvolvimento de software · Backend · Banco de dados**
 
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isabelle-girard-001451377/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-574078?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isabelle-girard-001451377/)
+[![GitHub](https://img.shields.io/badge/GitHub-302044?style=for-the-badge&logo=github&logoColor=white)](https://github.com/b4girard)
 
 </div>
 
 ---
 
-## 👋 Sobre mim
+## Sobre mim
 
-Estudante finalizando o curso técnico de **Informática no CEFET-RJ**, com formatura este ano. Gosto de aprender na prática, resolver problemas reais e transformar ideias em projetos.
+Sou Técnica em Informática pela **UFCIRJ**, com interesse em desenvolvimento de software, especialmente nas áreas de backend, banco de dados e desenvolvimento de aplicações.
 
-- 🎓 **Formação:** Técnico em Informática, CEFET-RJ
-- 🗄️ **Foco:** backend e banco de dados
-- 📫 **Buscando:** oportunidades de estágio e colaborações
+Gosto de aprender na prática, explorar novas tecnologias e transformar ideias em soluções. Ao longo da minha formação, participei de projetos acadêmicos que envolveram desenvolvimento web, aplicações mobile, integração entre sistemas e trabalho em equipe.
+
+- **Formação:** Técnica em Informática — UFCIRJ.
+- **Interesses:** Desenvolvimento de software, backend e banco de dados.
+- **Experiência:** Desenvolvimento de projetos acadêmicos, estágio em TI e monitoria em Banco de Dados.
 
 ---
 
-## 🛠️ Tecnologias que eu sei
+## Tecnologias
 
 <div align="center">
 
-| | |
+| Categoria | Tecnologias |
 |:--|:--|
-| **Linguagens** | <img src="https://skillicons.dev/icons?i=python,java,kotlin,cs,php,js&theme=dark" alt="linguagens" /> |
-| **Web** | <img src="https://skillicons.dev/icons?i=html,css,django&theme=dark" alt="web" /> |
-| **Banco de dados** | <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="banco de dados" /> |
-| **Ferramentas** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="ferramentas" /> |
+| **Linguagens** | <img src="https://skillicons.dev/icons?i=python,java,kotlin,c,cs,php,js&theme=dark" alt="Python, Java, Kotlin, C, C#, PHP e JavaScript" /> |
+| **Desenvolvimento Web** | <img src="https://skillicons.dev/icons?i=html,css,django&theme=dark" alt="HTML, CSS e Django" /> |
+| **Aplicações Mobile** | <img src="https://skillicons.dev/icons?i=react,expo&theme=dark" alt="React e Expo" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=spring&theme=dark" alt="Spring Boot" /> |
+| **Banco de dados** | <img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="MySQL e SQLite" /> |
+| **Ferramentas** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub e Visual Studio Code" /> |
 
 </div>
 
 ---
 
-## 🚀 Projetos
+## Projetos em destaque
 
-| Projeto | Descrição | Linguagem |
-|:--|:--|:--|
-| [**Arquivo_Cultural_PHP**](https://github.com/b4girard/Arquivo_Cultural_PHP) | Trabalho do 3º trimestre da disciplina de Web: uma espécie de biblioteca para livros e filmes. | `PHP` |
-| [**Arquivo-Cultural-LP**](https://github.com/b4girard/Arquivo-Cultural-LP) | Trabalho da disciplina de Linguagem de Programação: uma espécie de biblioteca para livros e filmes. | `C#` |
-| [**Problema_de_Transporte_CantoNoroeste**](https://github.com/b4girard/Problema_de_Transporte_CantoNoroeste) | Aplicação que resolve o Problema do Transporte pelo Método do Canto Noroeste, com execução passo a passo do algoritmo e interface gráfica. | `Java` |
-| [**Vital-Care**](https://github.com/b4girard/Vital-Care) | — | `Kotlin` |
-| [**Sociologia-Digital**](https://github.com/b4girard/Sociologia-Digital) | — | `JavaScript` |
+### VitalCare
+
+Sistema de monitoramento remoto de informações de saúde, integrando aplicativo mobile, dispositivo vestível e serviços de backend.
+
+- Aplicativo desenvolvido com Expo e React Native.
+- Backend desenvolvido com Java e Spring Boot.
+- Integração com o relógio TC Watch Pro 5.
+- Comunicação entre aplicativo, servidor e dispositivo vestível.
+- Consulta e histórico de indicadores.
+- Inserção manual de informações, incluindo saturação de oxigênio.
+
+**Tecnologias:** Java, Spring Boot, React Native, Expo e banco de dados.
+
+[Repositório VitalCare](https://github.com/b4girard/Vital-Care)
+
+### URBIAN
+
+Sistema web para gerenciamento de serviços condominiais, conectando administradores, síndicos e prestadores de serviços.
+
+- Gerenciamento de solicitações de serviços.
+- Cadastro e acompanhamento de orçamentos.
+- Agendamento e acompanhamento de serviços.
+- Comunicação entre usuários envolvidos.
+- Participação no desenvolvimento frontend, backend e banco de dados.
+
+**Tecnologias:** Python, Django, HTML, CSS, JavaScript e SQLite.
+
+Projeto desenvolvido em dupla como trabalho de conclusão do curso Técnico em Informática.
+
+[Repositório original do projeto](https://github.com/NI2026-Projeto-Final/projeto-urbian)
+
+### Sociologia Digital
+
+Site de apresentação do projeto Sociologia Digital, reunindo e divulgando suas obras, produções e iniciativas em uma galeria digital.
+
+- Galeria digital de produções.
+- Páginas para apresentação das obras.
+- Organização de imagens e recursos de audiodescrição.
+- Interface adaptada para dispositivos móveis.
+- Acesso por QR Code.
+
+**Tecnologias:** HTML, CSS e JavaScript.
+
+[Repositório Sociologia Digital](https://github.com/b4girard/Sociologia-Digital)
+
+---
+
+## Experiência
+
+**Estagiária de TI — CF Consultoria**
+
+Atuação com suporte técnico, manutenção e configuração de computadores, instalação de programas, atualização de sites, organização de documentos e planilhas e atendimento aos funcionários.
+
+**Monitora de Banco de Dados — UFCIRJ**
+
+Apoio aos estudantes na resolução de dúvidas, acompanhamento de atividades práticas em laboratório e atendimento presencial e remoto por meio do Microsoft Teams.
+
+---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=10B981&section=footer" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=302044,574078,718C79,A3B89A" width="100%" alt="Footer" />
 
 </div>
