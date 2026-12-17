@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:302044,35:574078,70:718C79,100:A3B89A&text=ISABELLE%20GIRARD&fontColor=FFFFFF&fontSize=48&fontAlignY=43&desc=TECNOLOGIA%20%20%2F%2F%20CRIATIVIDADE%20%20%2F%2F%20DESENVOLVIMENTO&descSize=13&descAlignY=65" width="100%" alt="Isabelle Girard" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:302044,35:574078,70:718C79,100:A3B89A&text=ISABELLE%20GIRARD&fontColor=FFFFFF&fontSize=48&fontAlignY=40&desc=TECNOLOGIA%20%20%2F%2F%20CRIATIVIDADE%20%20%2F%2F%20DESENVOLVIMENTO&descSize=13&descAlignY=65" width="100%" alt="Isabelle Girard" />
 
 <br/>
 
@@ -23,9 +23,9 @@
 
 ### Um pouco sobre mim
 
-Sou técnica em Informática pela UFCIRJ e gosto de explorar como a tecnologia pode transformar ideias em soluções reais.
+Sou Técnica em Informática pela UFCIRJ, interessada em desenvolvimento de software, principalmente backend e banco de dados.
 
-Tenho interesse especial por desenvolvimento backend, banco de dados e integração entre sistemas. Minha experiência com projetos acadêmicos me permitiu trabalhar em diferentes etapas do desenvolvimento, desde a construção de interfaces até a lógica e a comunicação com servidores.
+Gosto de aprender na prática e desenvolver soluções. Já trabalhei em projetos envolvendo aplicações web e mobile, integração de sistemas e comunicação com servidores.
 
 </td>
 <td width="35%" valign="center" align="center">
@@ -52,11 +52,11 @@ Integração de sistemas
 
 <div align="center">
 
-**PROGRAMMING LANGUAGES**
+**LINGUAGENS**
 
 <img src="https://skillicons.dev/icons?i=python,java,kotlin,c,cs,php,js&theme=dark" alt="Python, Java, Kotlin, C, C#, PHP e JavaScript" />
 
-**WEB & MOBILE**
+**WEB E MOBILE**
 
 <img src="https://skillicons.dev/icons?i=html,css,django,react&theme=dark" alt="HTML, CSS, Django e React" />
 
@@ -64,11 +64,11 @@ Integração de sistemas
 
 <img src="https://skillicons.dev/icons?i=spring&theme=dark" alt="Spring Boot" />
 
-**DATABASES**
+**BANCOS DE DADOS**
 
 <img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="MySQL e SQLite" />
 
-**DEVELOPMENT TOOLS**
+**FERRAMENTAS**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub e Visual Studio Code" />
 
