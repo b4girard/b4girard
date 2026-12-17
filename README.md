@@ -1,108 +1,174 @@
- <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=302044,574078,718C79,A3B89A&text=Isabelle%20Girard&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=T%C3%A9cnica%20em%20Inform%C3%A1tica%20%7C%20UFCIRJ&descAlignY=58&descSize=18" width="100%" alt="Isabelle Girard" />
+<div align="center">
 
-**Desenvolvimento de software · Backend · Banco de dados**
+<img src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:302044,35:574078,70:718C79,100:A3B89A&text=ISABELLE%20GIRARD&fontColor=FFFFFF&fontSize=48&fontAlignY=43&desc=TECNOLOGIA%20%20%2F%2F%20CRIATIVIDADE%20%20%2F%2F%20DESENVOLVIMENTO&descSize=13&descAlignY=65" width="100%" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-574078?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isabelle-girard-001451377/)
-[![GitHub](https://img.shields.io/badge/GitHub-302044?style=for-the-badge&logo=github&logoColor=white)](https://github.com/b4girard)
+<br/>
+
+<sub>DESENVOLVEDORA DE SOFTWARE · TÉCNICA EM INFORMÁTICA PELA UFCIRJ</sub>
+
+<br/><br/>
+
+[LinkedIn](https://www.linkedin.com/in/isabelle-girard-001451377/)
+&nbsp; · &nbsp;
+[GitHub](https://github.com/b4girard)
 
 </div>
 
 ---
 
-## Sobre mim
+<table>
+<tr>
+<td width="65%" valign="top">
 
-Sou Técnica em Informática pela **UFCIRJ**, com interesse em desenvolvimento de software, especialmente nas áreas de backend, banco de dados e desenvolvimento de aplicações.
+### Um pouco sobre mim
 
-Gosto de aprender na prática, explorar novas tecnologias e transformar ideias em soluções. Ao longo da minha formação, participei de projetos acadêmicos que envolveram desenvolvimento web, aplicações mobile, integração entre sistemas e trabalho em equipe.
+Sou técnica em Informática pela UFCIRJ e gosto de explorar como a tecnologia pode transformar ideias em soluções reais.
 
-- **Formação:** Técnica em Informática — UFCIRJ.
-- **Interesses:** Desenvolvimento de software, backend e banco de dados.
-- **Experiência:** Desenvolvimento de projetos acadêmicos, estágio em TI e monitoria em Banco de Dados.
+Tenho interesse especial por desenvolvimento backend, banco de dados e integração entre sistemas. Minha experiência com projetos acadêmicos me permitiu trabalhar em diferentes etapas do desenvolvimento, desde a construção de interfaces até a lógica e a comunicação com servidores.
 
----
+</td>
+<td width="35%" valign="center" align="center">
 
-## Tecnologias
+**ÁREAS DE INTERESSE**
+
+Backend
+
+Banco de dados
+
+Desenvolvimento web
+
+Aplicações mobile
+
+Integração de sistemas
+
+</td>
+</tr>
+</table>
+
+## / 01 — Stack
 
 <div align="center">
 
-| Categoria | Tecnologias |
-|:--|:--|
-| **Linguagens** | <img src="https://skillicons.dev/icons?i=python,java,kotlin,c,cs,php,js&theme=dark" alt="Python, Java, Kotlin, C, C#, PHP e JavaScript" /> |
-| **Desenvolvimento Web** | <img src="https://skillicons.dev/icons?i=html,css,django&theme=dark" alt="HTML, CSS e Django" /> |
-| **Aplicações Mobile** | <img src="https://skillicons.dev/icons?i=react,expo&theme=dark" alt="React e Expo" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=spring&theme=dark" alt="Spring Boot" /> |
-| **Banco de dados** | <img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="MySQL e SQLite" /> |
-| **Ferramentas** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub e Visual Studio Code" /> |
+**PROGRAMMING LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=python,java,kotlin,c,cs,php,js&theme=dark" />
+
+**WEB & MOBILE**
+
+<img src="https://skillicons.dev/icons?i=html,css,django,react&theme=dark" />
+
+**DATABASES & TOOLS**
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,spring,git,github,vscode&theme=dark" />
 
 </div>
 
 ---
 
-## Projetos em destaque
+## / 02 — Projetos selecionados
 
-### VitalCare
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Sistema de monitoramento remoto de informações de saúde, integrando aplicativo mobile, dispositivo vestível e serviços de backend.
+### 01. VITALCARE
 
-- Aplicativo desenvolvido com Expo e React Native.
-- Backend desenvolvido com Java e Spring Boot.
-- Integração com o relógio TC Watch Pro 5.
-- Comunicação entre aplicativo, servidor e dispositivo vestível.
-- Consulta e histórico de indicadores.
-- Inserção manual de informações, incluindo saturação de oxigênio.
+<sub>SAÚDE · MOBILE · INTEGRAÇÃO</sub>
 
-**Tecnologias:** Java, Spring Boot, React Native, Expo e banco de dados.
+Sistema de monitoramento remoto de informações de saúde, conectando aplicativo mobile, dispositivo vestível e servidor.
 
-[Repositório VitalCare](https://github.com/b4girard/Vital-Care)
+**O que desenvolvemos:**
+- Aplicativo para consulta e histórico de indicadores.
+- Gerenciamento de pacientes.
+- Integração com o TC Watch Pro 5.
+- Comunicação com backend e banco de dados.
+- Inserção manual de indicadores, incluindo saturação.
 
-### URBIAN
+**Tecnologias**
 
-Sistema web para gerenciamento de serviços condominiais, conectando administradores, síndicos e prestadores de serviços.
+`React Native` `Expo` `Java` `Spring Boot`
 
-- Gerenciamento de solicitações de serviços.
-- Cadastro e acompanhamento de orçamentos.
-- Agendamento e acompanhamento de serviços.
-- Comunicação entre usuários envolvidos.
-- Participação no desenvolvimento frontend, backend e banco de dados.
+[ Acessar repositório ](https://github.com/b4girard/Vital-Care)
 
-**Tecnologias:** Python, Django, HTML, CSS, JavaScript e SQLite.
+</td>
+<td width="50%" valign="top">
 
-Projeto desenvolvido em dupla como trabalho de conclusão do curso Técnico em Informática.
+### 02. URBIAN
 
-[Repositório original do projeto](https://github.com/NI2026-Projeto-Final/projeto-urbian)
+<sub>GESTÃO · WEB · SISTEMAS</sub>
 
-### Sociologia Digital
+Plataforma web para gerenciamento de serviços condominiais, aproximando administradores, síndicos e prestadores de serviços.
 
-Site de apresentação do projeto Sociologia Digital, reunindo e divulgando suas obras, produções e iniciativas em uma galeria digital.
+**Minha participação:**
+- Desenvolvimento frontend.
+- Implementação de funcionalidades backend.
+- Participação na estruturação do banco de dados.
+- Desenvolvimento em equipe como projeto final do curso.
 
-- Galeria digital de produções.
-- Páginas para apresentação das obras.
-- Organização de imagens e recursos de audiodescrição.
-- Interface adaptada para dispositivos móveis.
-- Acesso por QR Code.
+**Tecnologias**
 
-**Tecnologias:** HTML, CSS e JavaScript.
+`Python` `Django` `HTML` `CSS` `JavaScript` `SQLite`
 
-[Repositório Sociologia Digital](https://github.com/b4girard/Sociologia-Digital)
+[ Acessar projeto original ](https://github.com/NI2026-Projeto-Final/projeto-urbian)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03. SOCIOLOGIA DIGITAL
+
+<sub>EDUCAÇÃO · DIVULGAÇÃO · WEB</sub>
+
+Site de apresentação do projeto Sociologia Digital, criado para reunir e divulgar obras, produções e iniciativas em uma galeria digital.
+
+**Funcionalidades:**
+- Galeria de produções.
+- Páginas individuais para apresentação das obras.
+- Organização de imagens e audiodescrições.
+- Layout adaptado para dispositivos móveis.
+- Acesso facilitado por QR Code.
+
+**Tecnologias**
+
+`HTML` `CSS` `JavaScript`
+
+[ Acessar repositório ](https://github.com/b4girard/Sociologia-Digital)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### EM CONSTANTE EVOLUÇÃO
+
+<sub>APRENDER · EXPERIMENTAR · CONSTRUIR</sub>
+
+Cada projeto representa uma oportunidade de aprender algo novo, experimentar tecnologias e desenvolver soluções em equipe.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Experiência
+## / 03 — Experiência
 
-**Estagiária de TI — CF Consultoria**
+**CF Consultoria**  
+`Estagiária de TI`
 
-Atuação com suporte técnico, manutenção e configuração de computadores, instalação de programas, atualização de sites, organização de documentos e planilhas e atendimento aos funcionários.
+Suporte técnico, manutenção e configuração de computadores, instalação de programas, atualização de sites e organização de documentos e planilhas.
 
-**Monitora de Banco de Dados — UFCIRJ**
+**UFCIRJ**  
+`Monitora de Banco de Dados`
 
-Apoio aos estudantes na resolução de dúvidas, acompanhamento de atividades práticas em laboratório e atendimento presencial e remoto por meio do Microsoft Teams.
+Apoio aos estudantes em dúvidas e atividades práticas de laboratório, com atendimentos presenciais e remotos.
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=302044,574078,718C79,A3B89A" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:302044,45:574078,100:718C79&section=footer" width="100%" />
+
+<sub>ISABELLE GIRARD · DESENVOLVIMENTO EM CONSTRUÇÃO</sub>
 
 </div>
