@@ -119,7 +119,7 @@ Plataforma web para gerenciamento de serviços condominiais, aproximando adminis
 
 `Python` `Django` `HTML` `CSS` `JavaScript` `SQLite`
 
-[ Acessar projeto original ](https://github.com/NI2026-Projeto-Final/projeto-urbian)
+[ Acessar repositório ](https://github.com/b4girard/URBIAN)
 
 </td>
 </tr>
